@@ -1,0 +1,82 @@
+[
+    {
+        "rank": 1,
+        "name": "KIA",
+        "win": 87,
+        "lose": 55,
+        "draw": 2,
+        "winRate": "0.613"
+    },
+    {
+        "rank": 2,
+        "name": "삼성",
+        "win": 78,
+        "lose": 64,
+        "draw": 2,
+        "winRate": "0.549"
+    },
+    {
+        "rank": 3,
+        "name": "LG",
+        "win": 76,
+        "lose": 66,
+        "draw": 2,
+        "winRate": "0.535"
+    },
+    {
+        "rank": 4,
+        "name": "두산",
+        "win": 74,
+        "lose": 68,
+        "draw": 2,
+        "winRate": "0.521"
+    },
+    {
+        "rank": 5,
+        "name": "KT",
+        "win": 72,
+        "lose": 70,
+        "draw": 2,
+        "winRate": "0.507"
+    },
+    {
+        "rank": 6,
+        "name": "SSG",
+        "win": 72,
+        "lose": 70,
+        "draw": 2,
+        "winRate": "0.507"
+    },
+    {
+        "rank": 7,
+        "name": "롯데",
+        "win": 66,
+        "lose": 74,
+        "draw": 4,
+        "winRate": "0.471"
+    },
+    {
+        "rank": 8,
+        "name": "한화",
+        "win": 66,
+        "lose": 76,
+        "draw": 2,
+        "winRate": "0.465"
+    },
+    {
+        "rank": 9,
+        "name": "NC",
+        "win": 61,
+        "lose": 81,
+        "draw": 2,
+        "winRate": "0.430"
+    },
+    {
+        "rank": 10,
+        "name": "키움",
+        "win": 58,
+        "lose": 86,
+        "draw": 0,
+        "winRate": "0.403"
+    }
+]
